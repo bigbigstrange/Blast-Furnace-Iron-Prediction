@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# 赛题数据（禁止公开传播，请勿提交）
+code/Datasets/**/*
+!code/Datasets/README.md
+
+# 赛题 PDF / 文档（可选保留本地）
+*.pdf
+
+# 训练产出（可本地重新生成）
+code/models/*.pkl
+code/models/*.txt
+
+# 提交结果与压缩包
+code/outputs/
+*.zip
+
+# IDE
+.idea/
+.vscode/
+*.swp
